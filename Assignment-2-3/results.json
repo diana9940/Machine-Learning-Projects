@@ -1,0 +1,92 @@
+{
+    "group_members": [
+        {
+            "name": "Manahil Mohemd Ahmed Elhadi",
+            "id": "2401247840"
+        },
+        {
+            "name": "Nada Nagy Mohammed Al Sayed Belal",
+            "id": "2401243684"
+        },
+        {
+            "name": "Fatma Amer Mahmoud Hassan",
+            "id": "2401245977"
+        },
+        {
+            "name": "Diana Emil Nazmy Awad",
+            "id": "2401249759"
+        },
+        {
+            "name": "Gana Nasr Abdel atty Kabil",
+            "id": "2401244802"
+        }
+    ],
+    "best_hyperparameters": {
+        "KNN_Regressor": {
+            "metric": "manhattan",
+            "n_neighbors": 11,
+            "weights": "distance"
+        },
+        "KNN_Classifier": {
+            "metric": "manhattan",
+            "n_neighbors": 11,
+            "weights": "distance"
+        },
+        "RF_Regressor": {
+            "max_depth": 20,
+            "min_samples_split": 10,
+            "n_estimators": 200
+        },
+        "RF_Classifier": {
+            "max_depth": null,
+            "min_samples_split": 10,
+            "n_estimators": 200
+        },
+        "SVR": {
+            "C": 100,
+            "epsilon": 0.01,
+            "gamma": "scale"
+        },
+        "SVC": {
+            "C": 1,
+            "gamma": "scale"
+        }
+    },
+    "cv_stability": {
+        "RF Regressor": {
+            "mean": 0.9359,
+            "std": 0.0164
+        },
+        "SVR": {
+            "mean": 0.9242,
+            "std": 0.0175
+        },
+        "KNN Regressor": {
+            "mean": 0.8643,
+            "std": 0.0192
+        },
+        "RF Classifier": {
+            "mean": 0.8471,
+            "std": 0.0068
+        },
+        "SVC": {
+            "mean": 0.8579,
+            "std": 0.0084
+        },
+        "KNN Classifier": {
+            "mean": 0.7675,
+            "std": 0.0104
+        }
+    },
+    "ensemble_performance": {
+        "regression": {
+            "r2_score": 0.9152,
+            "rmse": 2.2929,
+            "mae": 0.2885
+        },
+        "classification": {
+            "accuracy": 0.8681,
+            "f1_score": 0.8686
+        }
+    }
+}
